@@ -1,0 +1,8 @@
+{
+  "anfitriao": "127.0.0.1",
+  "porta": 8000,
+  "llama_url": "http://127.0.0.1:8080",
+  "max_excertos": 4,
+  "max_tokens": 450,
+  "temperatura": 0.3
+}

@@ -1,0 +1,66 @@
+:root {
+  --fundo: #f4f1ea; --cartao: #ffffff; --texto: #1c1b19; --suave: #5f5b53;
+  --linha: #d9d4c8; --destaque: #b8431f; --destaque-texto: #ffffff; --aviso: #fff3d6;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --fundo: #171614; --cartao: #23211e; --texto: #f1ede4; --suave: #a8a297;
+          --linha: #3a3732; --destaque: #e0683f; --destaque-texto: #171614; --aviso: #3a2f14; }
+}
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+body { display: flex; flex-direction: column; background: var(--fundo); color: var(--texto);
+       font: 17px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+header { padding: 12px 16px 8px; border-bottom: 1px solid var(--linha); }
+header h1 { margin: 0; font-size: 19px; }
+#estado { margin: 2px 0 0; font-size: 13px; color: var(--suave); }
+main { flex: 1; min-height: 0; position: relative; }
+.vista { display: none; height: 100%; overflow-y: auto; padding: 16px; }
+.vista.ativa { display: block; }
+#vista-mapa { padding: 0; }
+#mapa { width: 100%; height: 100%; }
+h2 { font-size: 16px; margin: 24px 0 8px; }
+label { display: block; font-weight: 600; margin-bottom: 6px; }
+textarea { width: 100%; padding: 12px; font: inherit; color: inherit; background: var(--cartao);
+           border: 1px solid var(--linha); border-radius: 10px; resize: vertical; }
+button { font: inherit; cursor: pointer; }
+#enviar, .principal { width: 100%; margin-top: 8px; padding: 14px; font-weight: 600; border: 0;
+          border-radius: 10px; background: var(--destaque); color: var(--destaque-texto); }
+#enviar:disabled, .principal:disabled { opacity: .6; }
+.aviso { margin: 12px 0 0; padding: 8px 12px; font-size: 14px; background: var(--aviso); border-radius: 8px; }
+.troca, #guia, .caixa { margin-top: 16px; padding: 4px 16px 16px; background: var(--cartao);
+                           border: 1px solid var(--linha); border-radius: 12px; }
+.caixa h2 { margin-top: 12px; }
+.texto h3 { font-size: 16px; margin: 16px 0 4px; }
+.texto p { margin: 8px 0; }
+.texto ol, .texto ul { margin: 8px 0; padding-left: 24px; }
+.texto li { margin: 4px 0; }
+.fonte { margin-top: 12px; padding-top: 8px; border-top: 1px solid var(--linha); font-size: 14px; color: var(--suave); }
+.fonte button, .fichas button { border: 1px solid var(--linha); background: var(--cartao); color: var(--texto);
+                                border-radius: 999px; padding: 8px 14px; margin: 4px 6px 4px 0; }
+.rascunho { font-size: 13px; color: var(--suave); }
+code { background: var(--fundo); padding: 1px 5px; border-radius: 4px; font-size: .9em; }
+nav { display: flex; border-top: 1px solid var(--linha); background: var(--cartao);
+      padding-bottom: env(safe-area-inset-bottom); }
+nav button { flex: 1; padding: 16px 4px; border: 0; background: none; color: var(--suave); font-weight: 600; }
+nav button.ativo { color: var(--destaque); box-shadow: inset 0 3px 0 var(--destaque); }
+button:focus-visible, textarea:focus-visible { outline: 3px solid var(--destaque); outline-offset: 2px; }
+#vista-mapa { position: relative; }
+#abrir-mapas { position: absolute; left: 10px; top: 10px; z-index: 2; padding: 8px 14px; border-radius: 999px;
+               border: 1px solid var(--linha); background: var(--cartao); color: var(--texto); font-weight: 600; }
+#painel-mapas { position: absolute; inset: 0; z-index: 3; margin: 0; border: 0; border-radius: 0;
+                overflow-y: auto; padding: 4px 16px 24px; }
+#painel-mapas label { margin-top: 14px; }
+select { width: 100%; padding: 12px; font: inherit; color: inherit; background: var(--fundo);
+         border: 1px solid var(--linha); border-radius: 10px; }
+.principal { margin-top: 12px; }
+.secundario { width: 100%; margin-top: 10px; padding: 12px; border-radius: 10px; border: 1px solid var(--linha);
+              background: none; color: var(--texto); font-weight: 600; }
+progress { width: 100%; height: 14px; margin-top: 16px; accent-color: var(--destaque); }
+#lista-mapas button { display: block; width: 100%; text-align: left; margin: 6px 0; padding: 10px 14px;
+                      border: 1px solid var(--linha); border-radius: 10px; background: var(--fundo); color: var(--texto); }
+#lista-mapas button.atual { border-color: var(--destaque); box-shadow: inset 3px 0 0 var(--destaque); }
+.nota { margin: 0 0 8px; padding: 8px 12px; font-size: 14px; background: var(--aviso); border-radius: 8px; }
+.troca { padding: 12px 16px 16px; }
+.troca .pergunta { margin: 0 0 8px; font-weight: 600; }
+.troca .estado-ia { color: var(--suave); font-size: 14px; }
+#nova-conversa { margin-top: 12px; }

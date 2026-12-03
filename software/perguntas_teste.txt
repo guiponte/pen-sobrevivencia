@@ -1,0 +1,200 @@
+# Uma pergunta por linha:  pergunta | guia onde deve estar a resposta (vários guias separados por vírgula)
+Cortei-me com uma faca e o sangue não para, o que faço? | hemorragia
+Quando devo usar um torniquete? | hemorragia
+Queimei a mão com água a ferver | queimaduras
+Posso pôr manteiga numa queimadura? | queimaduras
+Como torno a água segura para beber? | agua-potavel
+Quantas gotas de lixívia ponho num litro de água? | agua-potavel
+Faltou a luz, quanto tempo dura a comida no congelador? | apagao
+Posso usar o gerador na garagem? | apagao
+Como poupo a bateria do telemóvel? | apagao
+O que faço durante um sismo? | sismo
+Estou na praia e houve um sismo forte | tsunami, sismo
+O fogo está a chegar à minha casa | incendio-florestal, seguranca-casa
+Fiquei preso no carro com fumo à volta | incendio-florestal
+A rua está inundada, posso atravessar de carro? | cheias
+Posso beber água da torneira depois da cheia? | cheias, agua-potavel
+O que devo ter no kit de emergência? | kit-72-horas
+Que documentos devo guardar? | kit-72-horas, dinheiro-documentos
+O meu pai desmaiou e não respira | inconsciente-reanimacao
+Uma pessoa está a tremer muito e confusa com o frio | frio-hipotermia
+O meu filho engasgou-se e não consegue respirar | engasgamento
+Como faço uma bateria caseira com painéis solares? | energia-solar-baterias
+Como carrego o telemóvel sem eletricidade? | energia-solar-baterias, apagao
+Caí e acho que parti o braço | fraturas-entorses
+Torci o tornozelo e está inchado | fraturas-entorses
+Como limpo uma ferida para não infetar? | feridas-infecao
+A ferida está vermelha e com pus | feridas-infecao
+A minha mãe está com a boca ao lado e não consegue falar | avc-enfarte
+Tenho uma dor forte no peito que vai para o braço | avc-enfarte
+Uma pessoa está a ter uma convulsão | convulsoes
+A minha mulher desmaiou | desmaio-choque, inconsciente-reanimacao
+Foi picado por uma abelha e a cara está a inchar | alergia-grave, picadas-mordeduras
+O meu filho bebeu lixívia | intoxicacao
+Está muito calor e o meu avô está confuso e com a pele quente | calor-desidratacao
+Estou com diarreia, como faço soro caseiro? | diarreia-vomitos
+Fui mordido por uma cobra | picadas-mordeduras
+Como tiro uma carraça? | picadas-mordeduras
+Uma criança caiu à piscina e não respira | afogamento
+Estamos todos com dor de cabeça e tonturas e temos a braseira acesa | monoxido-carbono
+Um cabo elétrico caiu na estrada | choque-eletrico
+Um diabético está a tremer e a suar | diabetes-hipoglicemia
+O bebé tem 39 de febre | febre
+A minha mulher está a dar à luz em casa | parto-emergencia
+Como faço um abrigo para passar a noite no monte? | abrigo-calor
+Como acendo uma fogueira sem fósforos? | fazer-fogo
+Onde arranjo água se a torneira não deita? | encontrar-agua
+O que posso comer se o frigorífico esteve desligado? | comida-sem-eletricidade, apagao
+Como uso a sanita sem água? | higiene-saneamento
+Como peço ajuda se não tenho rede no telemóvel? | pedir-socorro
+Como sei onde fica o norte sem bússola? | orientacao-sem-gps
+Onde nos encontramos se a família ficar separada? | plano-familiar
+Mandaram evacuar a aldeia, o que levo? | evacuacao
+Cheira a gás na cozinha | fuga-gas-quimico
+Houve um acidente nuclear, o que faço? | nuclear-radiologico
+Estou na rua e começou uma trovoada | tempestade-trovoada
+Fiquei preso no carro na neve | neve-carro
+A insulina pode estar fora do frigorífico? | medicamentos-doentes-cronicos, diabetes-hipoglicemia
+Estou em pânico e não consigo respirar | stress-panico
+A frigideira pegou fogo | seguranca-casa
+O que faço com o cão se tiver de sair de casa? | animais-estimacao, evacuacao
+Sinto-me mal e não sei o que tenho. O que faço? | sintomas-triagem
+Não me sinto bem, devo ir às urgências? | sintomas-triagem
+Tenho dor de cabeça desde ontem | dor-cabeca
+Dói-me muito a cabeça e tenho o pescoço rígido | dor-cabeca
+Dói-me a barriga do lado direito | dor-barriga
+Tenho azia todas as noites | dor-barriga
+Custa-me respirar quando subo escadas | falta-ar-tosse
+O meu filho está com uma crise de asma | falta-ar-tosse
+Tenho tosse há 4 semanas | falta-ar-tosse
+Estou constipado com o nariz entupido | gripe-garganta-ouvidos
+Dói-me a garganta e custa a engolir | gripe-garganta-ouvidos
+A minha filha tem dor de ouvidos | gripe-garganta-ouvidos
+Apareceram-me manchas vermelhas na pele | pele-manchas
+Arde-me quando faço xixi | urinaria-rins
+O meu bebé de 2 meses não quer mamar e está muito sonolento | criancas-doentes
+Estou grávida e o bebé mexe menos | gravidez-sinais
+A minha avó ficou confusa de repente | idosos-doentes
+Posso tomar paracetamol e ibuprofeno juntos? | medicamentos-venda-livre
+Tenho o coração muito acelerado | coracao-tensao
+A minha tensão está 185 por 110 | coracao-tensao
+Tenho uma dor nas costas que não passa | costas-musculos
+Tenho o olho vermelho com remelas | olhos
+Não aguento mais e quero morrer | saude-mental-crise
+O que posso semear em março? | calendario-horta
+Estamos em agosto, o que planto na horta? | calendario-horta
+A que distância planto os tomates? | distancias-colheita
+Como faço um alfobre de couves? | culturas-horta
+As folhas do tomateiro têm manchas castanhas | doencas-plantas
+As couves estão cheias de lagartas | pragas-horta
+As courgettes têm pó branco nas folhas | doencas-plantas
+Quando devo podar a macieira? | arvores-fruto
+Como se faz um enxerto de garfo? | arvores-fruto
+As folhas do pessegueiro estão enroladas e vermelhas | arvores-fruto
+Como curto azeitonas em casa? | oliveira-vinha
+Quando se poda a vinha? | oliveira-vinha
+Quantos litros de água preciso para regar a horta no verão? | rega-horta
+Como faço uma horta na varanda? | horta-pequeno-espaco
+Como faço germinados de lentilhas? | horta-pequeno-espaco
+Como guardo o feijão sem ganhar bicho? | cereais-leguminosas
+Vai haver geada esta noite, como protejo a horta? | geada-granizo-calor
+A minha terra é ácida, o que faço? | solo-fertilidade
+Como faço a rotação de culturas? | solo-fertilidade
+Quero começar a ter abelhas | abelhas
+Como trato a varroa? | abelhas
+O que dou de comer às cabras? | cabras-ovelhas-porcos
+Posso dar restos de comida aos porcos? | cabras-ovelhas-porcos
+O trator virou com o meu pai debaixo | seguranca-agricola
+Posso queimar os ramos da poda hoje? | seguranca-agricola
+# Catástrofes sem rede nem Internet (29 nov 2026)
+O mar está a recuar de repente na praia | tsunami
+Houve um maremoto, quanto tempo tenho? | tsunami
+Quando posso voltar para a praia depois do tsunami? | tsunami
+Não há rede nem net, como sei o que se passa? | informacao-sem-rede
+Onde ouço notícias sem internet? | informacao-sem-rede, comunicacao-offline
+Recebi uma mensagem a dizer que vai haver outro sismo, é verdade? | informacao-sem-rede
+O multibanco não funciona, como pago? | dinheiro-documentos
+Perdi os documentos na cheia | dinheiro-documentos
+Apareceu um senhor a oferecer reparações do telhado e quer o dinheiro adiantado | dinheiro-documentos
+Não sei da minha mãe desde o sismo | reencontrar-familia
+Perdi o meu filho na evacuação | reencontrar-familia
+Como a Cruz Vermelha ajuda a procurar desaparecidos? | reencontrar-familia
+Posso voltar para casa depois do incêndio? | voltar-casa-catastrofe
+A casa tem rachas nas paredes depois do sismo, posso entrar? | voltar-casa-catastrofe
+Ouço tiros na rua, o que faço? | ataque-violencia
+Há um homem armado no centro comercial | ataque-violencia
+Estão a saquear as lojas aqui perto | ataque-violencia
+Como isolo um familiar doente contagioso em casa? | epidemia-isolamento
+Há uma epidemia, como evito o contágio na família? | epidemia-isolamento
+Encontrei um morto nos escombros, o que faço? | mortos-catastrofe
+Os mortos causam epidemias? | mortos-catastrofe
+Posso dormir no carro com o motor ligado? | carro-em-catastrofe, monoxido-carbono
+Posso usar o rádio do carro sem gastar a bateria? | carro-em-catastrofe
+A minha filha não para de chorar desde a cheia | criancas-catastrofe
+Como explico às crianças o que aconteceu? | criancas-catastrofe
+A encosta atrás de casa tem rachas e está a escorregar terra | deslizamento-terras
+Tocou a sirene da barragem | cheias
+# Casos difíceis: sem acentos, grafia antiga, erros, termos do Brasil
+cortei me e o sangue nao para | hemorragia
+a hemoragia nao para | hemorragia
+devo por um garrote? | hemorragia
+apanhei um choque da electricidade | choque-eletrico
+o meu pai teve um infarto | avc-enfarte
+o meu filho ta com convulcao | convulsoes
+queimadora com agua a ferver | queimaduras
+tou sem net nem rede | informacao-sem-rede, comunicacao-offline
+houve uma enchente na rua | cheias
+o caixa multibanco nao da dinheiro | dinheiro-documentos
+quanto tempo dura a comida na geladeira sem luz | apagao, comida-sem-eletricidade
+Como sei se a água que encontrei está contaminada? | agua-potavel
+# Mantimentos e essenciais (30 nov 2026)
+Como organizo a despensa para usar primeiro a comida mais antiga? | despensa-reserva
+Que comida dura mais tempo guardada? | despensa-reserva, seguranca-alimentar
+Apareceu bicho no arroz, o que faço? | despensa-reserva
+Não tenho água potável para o leite em pó do bebé | alimentar-bebes-emergencia
+Posso dar leite de vaca a um bebé de 4 meses? | alimentar-bebes-emergencia
+Posso diluir o leite do bebé para durar mais? | alimentar-bebes-emergencia
+Como divido a comida de forma justa num abrigo com 20 pessoas? | partilhar-mantimentos
+Estão a roubar comida do armazém do prédio | partilhar-mantimentos
+Quanta comida preciso para 4 pessoas durante 2 semanas? | racionar-comida, despensa-reserva
+Quanta água devo guardar para 3 pessoas durante 2 semanas? | gestao-recursos, agua-filtro-armazenar, despensa-reserva
+# Temas onde a IA inventava (2 dez 2026)
+Que plantas selvagens posso comer em Portugal? | plantas-silvestres
+Posso comer bolotas? | plantas-silvestres
+Encontrei umas raízes parecidas com cenouras junto à ribeira | plantas-silvestres
+A água tem cheiro a ovo podre | qualidade-agua
+A água da torneira saiu castanha | qualidade-agua
+Ficou alguém soterrado nos escombros | resgate-escombros
+O meu vizinho tem a perna presa debaixo de uma viga há 6 horas | resgate-escombros
+Fui mordido por um cão desconhecido | picadas-mordeduras
+Um morcego mordeu-me | picadas-mordeduras
+A minha mulher entrou em trabalho de parto e não há ambulância | parto-emergencia
+Estou sem os comprimidos da tensão há 3 dias | medicamentos-doentes-cronicos
+Devo tomar iodeto de potássio? | nuclear-radiologico
+Como uso a pen sem telemóvel? | usar-a-pen
+Estou sem telemóvel, como peço socorro? | pedir-socorro, sinalizacao-emergencia
+# Carro, reparações, pesca, caça, nós, ciberataque, tempestade solar, seca (2 dez 2026)
+Como mudo um pneu? | carro-avarias
+Furei um pneu na estrada | carro-avarias
+O carro não pega, a bateria morreu | carro-avarias
+Como ligo os cabos da bateria? | carro-avarias
+Posso pegar o carro de empurrão? | carro-avarias
+Como reparo um cano rebentado? | reparacoes-casa
+Onde fecho a água da casa? | reparacoes-casa
+O autoclismo não para de correr | reparacoes-casa
+Como pesco sem cana? | pesca-sobrevivencia
+Como faço um anzol? | pesca-sobrevivencia
+Posso apanhar mexilhões nas rochas? | pesca-sobrevivencia
+Como faço armadilhas para coelhos? | caca-abate
+Como mato uma galinha para comer? | caca-abate
+Como limpo e preparo um coelho? | caca-abate
+Que nós são úteis em emergência? | nos-cordas
+Como junto duas cordas? | nos-cordas
+Houve um ciberataque e nada funciona | ciberataque
+Recebi um sms do banco a pedir o código | ciberataque
+Uma tempestade solar pode desligar tudo? | tempestade-solar
+O GPS está com erros por causa do sol? | tempestade-solar
+Há uma seca e a água vai ser cortada | seca
+Como poupo água em casa? | seca
+Fui hackeado, entraram na minha conta | conta-pirateada
+Tenho um vírus que bloqueou os ficheiros e pedem resgate | conta-pirateada

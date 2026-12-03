@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.gguf
+*.pmtiles
+*.exe
+*.dll
+software/ia/llama/
+.env

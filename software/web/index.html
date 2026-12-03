@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pen de Sobrevivência</title>
+<link rel="stylesheet" href="lib/maplibre-gl.css">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header>
+  <h1>Pen de Sobrevivência</h1>
+  <p id="estado" aria-live="polite">A verificar…</p>
+</header>
+
+<main>
+  <section id="vista-perguntar" class="vista ativa">
+    <form id="form-pergunta">
+      <label for="pergunta">O que se passa?</label>
+      <textarea id="pergunta" rows="2" placeholder="Descreve o que se passa, com os detalhes que souberes" required></textarea>
+      <button type="submit" id="enviar">Perguntar</button>
+    </form>
+    <p class="aviso">Em perigo de vida, liga 112 primeiro. Estas respostas não substituem ajuda médica.</p>
+    <div id="conversa" aria-live="polite"></div>
+    <button type="button" id="nova-conversa" class="secundario" hidden>Nova conversa</button>
+    <h2>Fichas de consulta</h2>
+    <div id="fichas" class="fichas"></div>
+    <article id="guia" class="texto" hidden></article>
+  </section>
+
+  <section id="vista-mapa" class="vista">
+    <div id="mapa"></div>
+    <button type="button" id="abrir-mapas" hidden>Mapas</button>
+    <div id="painel-mapas" class="caixa" hidden>
+      <h2 id="titulo-mapas">Escolhe o teu país</h2>
+      <p id="texto-mapas">A pen guarda só o mapa da zona que escolheres, para poupar espaço. A transferência precisa de internet e faz-se uma só vez.</p>
+      <div id="lista-mapas"></div>
+      <label for="pais">País ou região</label>
+      <select id="pais"></select>
+      <label for="detalhe">Detalhe</label>
+      <select id="detalhe"></select>
+      <p id="tamanho" class="rascunho" aria-live="polite"></p>
+      <button type="button" id="transferir" class="principal">Transferir mapa</button>
+      <div id="progresso" hidden>
+        <progress id="barra"></progress>
+        <p id="texto-progresso" aria-live="polite"></p>
+      </div>
+      <button type="button" id="fechar-mapas" class="secundario" hidden>Voltar ao mapa</button>
+    </div>
+  </section>
+
+  <section id="vista-mensagens" class="vista">
+    <div class="caixa">
+      <h2>Mensagens</h2>
+      <p>As mensagens entre pens por rádio LoRa chegam na fase 3 do desenvolvimento.</p>
+    </div>
+  </section>
+</main>
+
+<nav>
+  <button data-vista="perguntar" class="ativo">Perguntar</button>
+  <button data-vista="mapa">Mapa</button>
+  <button data-vista="mensagens">Mensagens</button>
+</nav>
+
+<script src="lib/maplibre-gl.js"></script>
+<script src="lib/pmtiles.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

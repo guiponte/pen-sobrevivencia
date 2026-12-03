@@ -1,0 +1,23 @@
+MAPAS OFFLINE
+=============
+
+Os mapas ficam nesta pasta, um ficheiro .pmtiles por país ou região.
+
+Para acrescentar um mapa, abre a página da pen, vai ao separador Mapa,
+carrega em "Mapas", escolhe o país e o detalhe e carrega em "Transferir mapa".
+A transferência precisa de internet e faz-se uma só vez; depois o mapa
+funciona offline. A página mostra o tamanho antes de transferir.
+
+Tamanhos de Portugal continental, para referência:
+  Leve      cerca de 32 MB
+  Médio     cerca de 182 MB
+  Completo  cerca de 653 MB
+
+O ficheiro pmtiles.exe é a ferramenta que recorta o país do mapa mundial
+(projeto go-pmtiles, do Protomaps). Não o apagues. Na pen, com Linux, é
+preciso a versão Linux da mesma ferramenta, com o nome "pmtiles".
+
+Para apagar um mapa, apaga o ficheiro .pmtiles correspondente.
+
+Os dados são do OpenStreetMap (© contribuidores do OpenStreetMap), na versão
+preparada pelo projeto Protomaps.
