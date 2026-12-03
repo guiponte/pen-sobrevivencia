@@ -14,7 +14,7 @@ Uma pen USB que funciona **sem internet nem rede móvel**: responde a perguntas 
 
 ## Resultados
 
-Avaliação automática com 295 perguntas em 24 temas: **98 % de respostas corretas** (`software/relatorio_avaliacao.md`).
+Avaliação automática com 295 perguntas em 32 temas: **98 % de respostas corretas** (`software/relatorio_avaliacao.md`).
 
 ## Arquitetura
 
@@ -52,6 +52,10 @@ python software/avaliacao.py   # avalia as respostas da IA
 - `docs/01-arquitetura-componentes-circuitos.pdf` — hardware, componentes e circuitos
 - `docs/03-roadmap.pdf` — fases de desenvolvimento
 - `docs/04-estado-do-projeto.pdf`, `docs/05-estado-do-projeto.pdf` — estado atual
+
+## Licenças de terceiros
+
+O MapLibre GL JS, o PMTiles, as fontes Noto e os ícones do mapa têm licenças próprias: ver [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Os dados do mapa são © contribuidores do OpenStreetMap.
 
 ## ⚠️ Aviso
 
